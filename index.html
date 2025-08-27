@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Emergency Hotline</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="color-scheme" content="light dark" />
+  </head>
+  <body class="min-h-screen bg-slate-100 text-slate-900">
+    <!-- NAVBAR -->
+    <nav
+      class="sticky top-0 z-30 w-full border-b border-slate-200 bg-white/90 backdrop-blur"
+    >
+      <div
+        class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-2 text-base font-semibold">
+          <img src="./assets/logo.png" class="h-6 w-6" alt="emblem" />
+          <span>Emergency Service</span>
+        </div>
+        <ul class="flex items-center gap-3 text-sm">
+          <li>
+            <span
+              class="inline-flex items-center gap-1 rounded-full bg-emerald-50 text-emerald-700 px-3 py-1 border border-emerald-200"
+              ><span class="h-6 w-6"
+                ><img src="./assets/heart.png" alt="" srcset="" /></span
+              ><span id="heartCount" class="font-bold text-black text-2xl"
+                >0</span
+              ></span
+            >
+          </li>
+          <li>
+            <span
+              class="inline-flex items-center gap-1 rounded-full bg-yellow-50 text-yellow-700 px-3 py-1 border border-yellow-200"
+              ><span id="coinCount" class="font-bold text-black text-2xl"
+                >100</span
+              ><span class="h-5 w-5"
+                ><img src="./assets/coin.png" alt="" srcset="" /> </span
+            ></span>
+          </li>
+          <li>
+            <span
+              class="inline-flex items-center gap-1 rounded-full bg-[#00A63E] text-white px-3 py-1 border border-emerald-200"
+              ><span id="copyCount" class="font-bold text-white text-2xl"
+                >0</span
+              ><span>Copy</span></span
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <header
+      class="bg-gradient-to-r from-[#013223] via-[#006747] to-[#013223] text-white"
+    >
+      <div class="mx-auto max-w-6xl px-4 py-12 text-center">
+        <div
+          class="mx-auto mb-3 h-16 w-16 rounded-full grid place-items-center bg-white/20 ring-2 ring-white/40"
+        >
+          <img src="./assets/logo-dark.png" alt="" />
+        </div>
+        <h1 class="text-3xl md:text-4xl font-extrabold">
+          Emergency Service Directory
+        </h1>
+        <p class="mt-2 text-emerald-100">
+          Government Emergency Services at Your Fingertips — A Project by
+          Government of the People's Republic of Bangladesh
+        </p>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main
+      class="mx-auto max-w-6xl px-4 py-8 grid grid-cols-1 lg:grid-cols-12 gap-6"
+    >
+      <!-- LEFT: CARDS -->
+      <section class="lg:col-span-9">
+        <h2 class="text-xl font-semibold mb-4">Emergency Hotlines</h2>
+
+        <!-- GRID CONTAINER -->
+        <div
+          id="cardGrid"
+          class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"
+        >
+          <!-- Card 1 -->
+          <article
+            class="card rounded-2xl border border-slate-200 bg-white p-4 flex flex-col gap-3"
+            data-service="National Emergency Number"
+            data-number="999"
+          >
+            <!-- Top Row: Icon + Heart -->
+            <div class="flex items-start justify-between">
+              <div
+                class="h-10 w-10 rounded-lg bg-pink-200 flex items-center justify-center"
+              >
+                <img src="./assets/emergency.png" alt="Phone" class="h-6 w-6" />
+              </div>
+              <button class="btn-heart px-2">♡</button>
+            </div>
+
+            <!-- Text Content -->
+            <div>
+              <h3 class="text-base font-semibold">National Emergency Number</h3>
+              <p class="text-sm text-slate-500">National Emergency</p>
+              <p class="text-2xl font-bold mt-2">999</p>
+              <span
+                class="inline-block mt-1 text-xs px-2 py-0.5 rounded-full bg-slate-200 text-slate-700"
+                >All</span
+              >
+            </div>
+
+            <!-- Buttons -->
+            <div class="flex gap-2 mt-3">
+              <button
+                class="copy-btn flex-1 px-3 py-2 rounded border border-slate-300 bg-white text-slate-700 hover:bg-gray-300"
+              >
+                Copy
+              </button>
+              <button
+                class="call-btn flex-1 px-3 py-2 rounded bg-[#00A63E] hover:bg-[#009235] text-white"
+              >
+                Call
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article
+            class="card rounded-2xl border border-slate-200 bg-white p-4 flex flex-col gap-3"
+            data-service="National Emergency Number"
+            data-number="999"
+          >
+            <!-- Top Row: Icon + Heart -->
+            <div class="flex items-start justify-between">
+              <div
+                class="h-10 w-10 rounded-lg bg-blue-200 flex items-center justify-center"
+              >
+                <img src="./assets/police.png" alt="Phone" class="h-6 w-6" />
+              </div>
+              <button class="btn-heart px-2">♡</button>
+            </div>
+
+            <!-- Text Content -->
+            <div>
+              <h3 class="text-base font-semibold">Police Helpline Number</h3>
+              <p class="text-sm text-slate-500">Police</p>
+              <p class="text-2xl font-bold mt-2">999</p>
+              <span
+                class="inline-block mt-1 text-xs px-2 py-0.5 rounded-full bg-slate-200 text-slate-700"
+                >Police</span
+              >
+            </div>
+
+            <!-- Buttons -->
+            <div class="flex gap-2 mt-3">
+              <button
+                class="copy-btn flex-1 px-3 py-2 rounded border border-slate-300 bg-white text-slate-700 hover:bg-gray-300"
+              >
+                Copy
+              </button>
+              <button
+                class="call-btn flex-1 px-3 py-2 rounded bg-[#00A63E] hover:bg-[#009235] text-white"
+              >
+                Call
+              </button>
+            </div>
+          </article>
+          <!-- Card 3 -->
+          <article
+            class="card rounded-2xl border border-slate-200 bg-white p-4 flex flex-col gap-3"
+            data-service="National Emergency Number"
+            data-number="999"
+          >
+            <!-- Top Row: Icon + Heart -->
+            <div class="flex items-start justify-between">
+              <div
+                class="h-10 w-10 rounded-lg bg-blue-200 flex items-center justify-center"
+              >
+                <img
+                  src="./assets/fire-service.png"
+                  alt="Phone"
+                  class="h-6 w-6"
+                />
+              </div>
+              <button class="btn-heart px-2">♡</button>
+            </div>
+
+            <!-- Text Content -->
+            <div>
+              <h3 class="text-base font-semibold">Fire Service Number</h3>
+              <p class="text-sm text-slate-500">Fire Service</p>
+              <p class="text-2xl font-bold mt-2">999</p>
+              <span
+                class="inline-block mt-1 text-xs px-2 py-0.5 rounded-full bg-slate-200 text-slate-700"
+                >Fire</span
+              >
+            </div>
+
+            <!-- Buttons -->
+            <div class="flex gap-2 mt-3">
+              <button
+                class="copy-btn flex-1 px-3 py-2 rounded border border-slate-300 bg-white text-slate-700 hover:bg-gray-300"
+              >
+                Copy
+              </button>
+              <button
+                class="call-btn flex-1 px-3 py-2 rounded bg-[#00A63E] hover:bg-[#009235] text-white"
+              >
+                Call
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article
+            class="card rounded-2xl border border-slate-200 bg-white p-4 flex flex-col gap-3"
+            data-service="National Emergency Number"
+            data-number="999"
+          >
+            <!-- Top Row: Icon + Heart -->
+            <div class="flex items-start justify-between">
+              <div
+                class="h-10 w-10 rounded-lg bg-blue-200 flex items-center justify-center"
+              >
+                <img src="./assets/ambulance.png" alt="Phone" class="h-6 w-6" />
+              </div>
+              <button class="btn-heart px-2">♡</button>
+            </div>
+
+            <!-- Text Content -->
+            <div>
+              <h3 class="text-base font-semibold">Ambulance Service</h3>
+              <p class="text-sm text-slate-500">Ambulance</p>
+              <p class="text-2xl font-bold mt-2">1994-999999</p>
+              <span
+                class="inline-block mt-1 text-xs px-2 py-0.5 rounded-full bg-slate-200 text-slate-700"
+                >Health</span
+              >
+            </div>
+
+            <!-- Buttons -->
+            <div class="flex gap-2 mt-3">
+              <button
+                class="copy-btn flex-1 px-3 py-2 rounded border border-slate-300 bg-white text-slate-700 hover:bg-gray-300"
+              >
+                Copy
+              </button>
+              <button
+                class="call-btn flex-1 px-3 py-2 rounded bg-[#00A63E] hover:bg-[#009235] text-white"
+              >
+                Call
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article
+            class="card rounded-2xl border border-slate-200 bg-white p-4 flex flex-col gap-3"
+            data-service="National Emergency Number"
+            data-number="999"
+          >
+            <!-- Top Row: Icon + Heart -->
+            <div class="flex items-start justify-between">
+              <div
+                class="h-10 w-10 rounded-lg bg-blue-200 flex items-center justify-center"
+              >
+                <img src="./assets/emergency.png" alt="Phone" class="h-6 w-6" />
+              </div>
+              <button class="btn-heart px-2">♡</button>
+            </div>
+
+            <!-- Text Content -->
+            <div>
+              <h3 class="text-base font-semibold">Women & Child Helpline</h3>
+              <p class="text-sm text-slate-500">Women & Child Helpline</p>
+              <p class="text-2xl font-bold mt-2">109</p>
+              <span
+                class="inline-block mt-1 text-xs px-2 py-0.5 rounded-full bg-slate-200 text-slate-700"
+                >Help</span
+              >
+            </div>
+
+            <!-- Buttons -->
+            <div class="flex gap-2 mt-3">
+              <button
+                class="copy-btn flex-1 px-3 py-2 rounded border border-slate-300 bg-white text-slate-700 hover:bg-gray-300"
+              >
+                Copy
+              </button>
+              <button
+                class="call-btn flex-1 px-3 py-2 rounded bg-[#00A63E] hover:bg-[#009235] text-white"
+              >
+                Call
+              </button>
+            </div>
+          </article>
+          <!-- Card 6 -->
+          <article
+            class="card rounded-2xl border border-slate-200 bg-white p-4 flex flex-col gap-3"
+            data-service="National Emergency Number"
+            data-number="999"
+          >
+            <!-- Top Row: Icon + Heart -->
+            <div class="flex items-start justify-between">
+              <div
+                class="h-10 w-10 rounded-lg bg-blue-200 flex items-center justify-center"
+              >
+                <img src="./assets/emergency.png" alt="Phone" class="h-6 w-6" />
+              </div>
+              <button class="btn-heart px-2">♡</button>
+            </div>
+
+            <!-- Text Content -->
+            <div>
+              <h3 class="text-base font-semibold">Anti-Corruption Helpline</h3>
+              <p class="text-sm text-slate-500">Anti-Corruption</p>
+              <p class="text-2xl font-bold mt-2">106</p>
+              <span
+                class="inline-block mt-1 text-xs px-2 py-0.5 rounded-full bg-slate-200 text-slate-700"
+                >Govt.</span
+              >
+            </div>
+
+            <!-- Buttons -->
+            <div class="flex gap-2 mt-3">
+              <button
+                class="copy-btn flex-1 px-3 py-2 rounded border border-slate-300 bg-white text-slate-700 hover:bg-gray-300"
+              >
+                Copy
+              </button>
+              <button
+                class="call-btn flex-1 px-3 py-2 rounded bg-[#00A63E] hover:bg-[#009235] text-white"
+              >
+                Call
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 7 -->
+          <article
+            class="card rounded-2xl border border-slate-200 bg-white p-4 flex flex-col gap-3"
+            data-service="National Emergency Number"
+            data-number="999"
+          >
+            <!-- Top Row: Icon + Heart -->
+            <div class="flex items-start justify-between">
+              <div
+                class="h-10 w-10 rounded-lg bg-blue-200 flex items-center justify-center"
+              >
+                <img
+                  src="./assets/emergency.png   "
+                  alt="Phone"
+                  class="h-6 w-6"
+                />
+              </div>
+              <button class="btn-heart px-2">♡</button>
+            </div>
+
+            <!-- Text Content -->
+            <div>
+              <h3 class="text-base font-semibold">Electricity Helpline</h3>
+              <p class="text-sm text-slate-500">Electricity Outage</p>
+              <p class="text-2xl font-bold mt-2">16216</p>
+              <span
+                class="inline-block mt-1 text-xs px-2 py-0.5 rounded-full bg-slate-200 text-slate-700"
+                >Electricity</span
+              >
+            </div>
+
+            <!-- Buttons -->
+            <div class="flex gap-2 mt-3">
+              <button
+                class="copy-btn flex-1 px-3 py-2 rounded border border-slate-300 bg-white text-slate-700 hover:bg-gray-300"
+              >
+                Copy
+              </button>
+              <button
+                class="call-btn flex-1 px-3 py-2 rounded bg-[#00A63E] hover:bg-[#009235] text-white"
+              >
+                Call
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 8 -->
+          <article
+            class="card rounded-2xl border border-slate-200 bg-white p-4 flex flex-col gap-3"
+            data-service="National Emergency Number"
+            data-number="999"
+          >
+            <!-- Top Row: Icon + Heart -->
+            <div class="flex items-start justify-between">
+              <div
+                class="h-10 w-10 rounded-lg bg-blue-200 flex items-center justify-center"
+              >
+                <img src="./assets/brac.png" alt="Phone" class="h-6 w-6" />
+              </div>
+              <button class="btn-heart px-2">♡</button>
+            </div>
+
+            <!-- Text Content -->
+            <div>
+              <h3 class="text-base font-semibold">Brac Helpline</h3>
+              <p class="text-sm text-slate-500">Brac</p>
+              <p class="text-2xl font-bold mt-2">16445</p>
+              <span
+                class="inline-block mt-1 text-xs px-2 py-0.5 rounded-full bg-slate-200 text-slate-700"
+                >NGO</span
+              >
+            </div>
+
+            <!-- Buttons -->
+            <div class="flex gap-2 mt-3">
+              <button
+                class="copy-btn flex-1 px-3 py-2 rounded border border-slate-300 bg-white text-slate-700 hover:bg-gray-300"
+              >
+                Copy
+              </button>
+              <button
+                class="call-btn flex-1 px-3 py-2 rounded bg-[#00A63E] hover:bg-[#009235] text-white"
+              >
+                Call
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 9 -->
+          <article
+            class="card rounded-2xl border border-slate-200 bg-white p-4 flex flex-col gap-3"
+            data-service="National Emergency Number"
+            data-number="999"
+          >
+            <!-- Top Row: Icon + Heart -->
+            <div class="flex items-start justify-between">
+              <div
+                class="h-10 w-10 rounded-lg bg-blue-200 flex items-center justify-center"
+              >
+                <img
+                  src="./assets/Bangladesh-Railway.png"
+                  alt="Phone"
+                  class="h-6 w-6"
+                />
+              </div>
+              <button class="btn-heart px-2">♡</button>
+            </div>
+
+            <!-- Text Content -->
+            <div>
+              <h3 class="text-base font-semibold">
+                Bangladesh Railway Helpline
+              </h3>
+              <p class="text-sm text-slate-500">Bangladesh Railway Helpline</p>
+              <p class="text-2xl font-bold mt-2">163</p>
+              <span
+                class="inline-block mt-1 text-xs px-2 py-0.5 rounded-full bg-slate-200 text-slate-700"
+                >Travel</span
+              >
+            </div>
+
+            <!-- Buttons -->
+            <div class="flex gap-2 mt-3">
+              <button
+                class="copy-btn flex-1 px-3 py-2 rounded border border-slate-300 bg-white text-slate-700 hover:bg-gray-300"
+              >
+                Copy
+              </button>
+              <button
+                class="call-btn flex-1 px-3 py-2 rounded bg-[#00A63E] hover:bg-[#009235] text-white"
+              >
+                Call
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- RIGHT: HISTORY -->
+      <aside
+        class="lg:col-span-3 rounded-2xl border border-slate-200 bg-white p-4"
+      >
+        <div class="flex items-center justify-between">
+          <h2 class="text-lg font-semibold flex items-center gap-2">
+            <span>📞</span>Call History
+          </h2>
+          <button
+            id="clearHistory"
+            class="px-3 py-1 rounded bg-[#00A63E] text-white"
+          >
+            Clear
+          </button>
+        </div>
+        <div id="historyList" class="mt-3 space-y-2 text-sm"></div>
+      </aside>
+    </main>
+
+    <script>
+      // --- state ---
+      let coins = 100,
+        hearts = 0,
+        copies = 0;
+
+      // --- dom refs ---
+      const heartCountEl = document.getElementById("heartCount");
+      const coinCountEl = document.getElementById("coinCount");
+      const copyCountEl = document.getElementById("copyCount");
+      const gridEl = document.getElementById("cardGrid");
+      const historyList = document.getElementById("historyList");
+      const clearBtn = document.getElementById("clearHistory");
+
+      const nowStr = () => new Date().toLocaleString();
+
+      function updateUI() {
+        heartCountEl.textContent = hearts;
+        coinCountEl.textContent = coins;
+        copyCountEl.textContent = copies;
+      }
+
+      function addHistoryEntry(name, number) {
+        const div = document.createElement("div");
+        div.className = "rounded border p-2 bg-slate-50";
+        div.textContent = `${name} (${number}) — ${nowStr()}`;
+        historyList.prepend(div);
+      }
+
+      // Event delegation for all cards
+      gridEl.addEventListener("click", async (e) => {
+        const card = e.target.closest(".card");
+        if (!card) return;
+        const name = card.dataset.service;
+        const number = card.dataset.number;
+
+        if (e.target.classList.contains("btn-heart")) {
+          hearts++;
+          updateUI();
+          return;
+        }
+        if (e.target.classList.contains("copy-btn")) {
+          try {
+            await navigator.clipboard.writeText(number);
+            copies++;
+            updateUI();
+            alert(`${name} (${number}) copied!`);
+          } catch (err) {
+            alert("Copy failed");
+          }
+          return;
+        }
+        if (e.target.classList.contains("call-btn")) {
+          if (coins < 20) {
+            alert("Not enough coins");
+            return;
+          }
+          alert(`Calling ${name} (${number})`);
+          coins -= 20;
+          updateUI();
+          addHistoryEntry(name, number);
+          return;
+        }
+      });
+
+      clearBtn.addEventListener("click", () => {
+        historyList.innerHTML = "";
+      });
+
+      updateUI();
+    </script>
+  </body>
+</html>
